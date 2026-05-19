@@ -1,0 +1,9 @@
+npm install node
+
+npm install -g @angular/cli
+
+cd user-app
+
+npm install
+
+ng serve
